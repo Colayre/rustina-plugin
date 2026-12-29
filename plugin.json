@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rustina",
+  "version": "1.0.0",
+  "description": "Keep your classic cars' records in Rustina: maintenance, parts, projects, reminders and photos, and buy and sell on its marketplace.",
+  "author": { "name": "Rustina", "email": "support@colayre.com", "url": "https://rustina.app" },
+  "homepage": "https://rustina.app/features/ai-assistants",
+  "license": "MIT",
+  "keywords": ["classic-cars", "car-maintenance", "restoration", "car-parts", "garage", "marketplace"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rustina",
+        "shortDescription": "Classic car records and parts",
+        "longDescription": "Rustina keeps the records of classic cars. Ask what a car needs next, log work from a receipt, keep track of parts and restoration projects, and buy or sell on the members' marketplace. You sign in with your own Rustina account, and in Rustina's Settings you choose whether ChatGPT may change things or only look.",
+        "developerName": "Rustina",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://rustina.app",
+        "supportURL": "https://rustina.app/faq",
+        "privacyPolicyURL": "https://rustina.app/privacy",
+        "termsOfServiceURL": "https://rustina.app/terms",
+        "defaultPrompt": ["What do my cars need in the next two months?", "Log this receipt on the right car", "Find parts on my wishlist that are for sale"],
+        "brandColor": "#8C2F1E",
+        "brandColorDark": "#D9A441",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

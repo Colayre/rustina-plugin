@@ -1,0 +1,6 @@
+{
+  "name": "rustina",
+  "owner": { "name": "Rustina", "email": "support@colayre.com" },
+  "description": "Rustina's plugin for keeping classic car records.",
+  "plugins": [{ "name": "rustina", "source": "./", "description": "Keep your classic cars' records in Rustina, and buy and sell on its marketplace." }]
+}

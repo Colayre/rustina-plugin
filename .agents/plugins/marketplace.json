@@ -1,0 +1,12 @@
+{
+  "name": "rustina",
+  "interface": { "displayName": "Rustina" },
+  "plugins": [
+    {
+      "name": "rustina",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

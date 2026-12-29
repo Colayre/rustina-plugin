@@ -1,0 +1,14 @@
+{
+  "name": "rustina",
+  "displayName": "Rustina",
+  "version": "1.0.0",
+  "description": "Keep your classic cars' records in Rustina: maintenance, parts, projects, reminders and photos, and buy and sell on its marketplace.",
+  "author": { "name": "Rustina", "email": "support@colayre.com", "url": "https://rustina.app" },
+  "homepage": "https://rustina.app/features/ai-assistants",
+  "privacyPolicyUrl": "https://rustina.app/privacy",
+  "license": "MIT",
+  "keywords": ["classic-cars", "car-maintenance", "restoration", "car-parts", "garage", "marketplace"],
+  "mcpServers": {
+    "rustina": { "type": "http", "url": "https://rustina.app/mcp" }
+  }
+}
