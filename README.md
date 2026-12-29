@@ -1,3 +1,5 @@
+![Rustina](assets/icon.svg)
+
 # Rustina
 
 Keep your classic cars' records from the AI assistant you already use.
