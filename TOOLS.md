@@ -17,6 +17,8 @@ What each tool on `https://rustina.app/mcp` can do:
 | `search_garage` | Search the garage | Read |
 | `look_up_vin` | Look up a VIN | Read |
 | `send_feedback` | Send feedback about Rustina | Sensitive write |
+| `list_notices` | Notices from Rustina | Read |
+| `ask_for_another_look` | Ask for another look at a notice | Sensitive write |
 | `list_cars` | List cars | Read |
 | `get_car` | A car's details | Read |
 | `get_car_timeline` | A car's timeline | Read |
@@ -24,6 +26,7 @@ What each tool on `https://rustina.app/mcp` can do:
 | `get_car_spending` | A car's spending by year | Read |
 | `add_car` | Add a car | Write |
 | `update_car` | Change a car | Write |
+| `set_car_archived` | Archive a car or bring it back | Sensitive write |
 | `set_car_sharing` | Share a car's page | Sensitive write |
 | `list_collections` | List collections | Read |
 | `get_collection` | A collection's cars | Read |
@@ -61,6 +64,7 @@ What each tool on `https://rustina.app/mcp` can do:
 | `list_photos` | List photos | Read |
 | `get_photo` | Look at a photo | Read |
 | `add_photo` | Add a photo | Write |
+| `add_print_review_photo` | Add a photo of a finished print | Sensitive write |
 | `update_photo_caption` | Caption a photo | Write |
 | `reorder_photos` | Reorder photos | Write |
 | `list_documents` | List documents | Read |
@@ -76,13 +80,22 @@ What each tool on `https://rustina.app/mcp` can do:
 | `get_print_plan` | A 3D print plan | Read |
 | `add_print_plan` | Publish a 3D print plan | Sensitive write |
 | `update_print_plan` | Change a 3D print plan | Sensitive write |
+| `search_print_requests` | Parts members want printed | Read |
+| `get_print_request` | A requested part | Read |
+| `add_print_request` | Ask for a part | Sensitive write |
+| `update_print_request` | Change a requested part | Sensitive write |
+| `set_print_request_vote` | Vote for a requested part | Sensitive write |
+| `set_print_request_making` | Say you are designing a requested part | Sensitive write |
+| `get_print_maker` | A maker of print plans | Read |
+| `review_print_plan` | Review a printed plan | Sensitive write |
+| `set_print_request_answer` | Give a plan for a requested part | Sensitive write |
 | `search_listings` | Search the marketplace | Read |
 | `get_listing_filter_options` | What the marketplace has | Read |
-| `get_listing_terms` | What listing a car takes | Read |
+| `get_listing_terms` | How many can be for sale | Read |
 | `get_listing` | A marketplace listing | Read |
 | `create_listing` | Put a car or part up for sale | Sensitive write |
 | `update_listing` | Change a listing | Sensitive write |
-| `renew_listing` | Renew a car listing | Sensitive write |
+| `renew_listing` | Renew a listing | Sensitive write |
 | `withdraw_listing` | Take a listing down | Sensitive write |
 | `mark_listing_sold` | Mark a listing sold | Sensitive write |
 | `set_sold_page` | Keep or remove a sold page | Sensitive write |
@@ -99,5 +112,5 @@ What each tool on `https://rustina.app/mcp` can do:
 | `answer_offer` | Accept or decline an offer | Sensitive write |
 | `mark_conversation_read` | Mark a conversation read | Write |
 | `set_conversation_block` | Block or unblock someone | Sensitive write |
-| `report` | Report a listing or conversation | Sensitive write |
+| `report` | Report content or a person | Sensitive write |
 | `delete_item` | Delete something for good | Sensitive write |

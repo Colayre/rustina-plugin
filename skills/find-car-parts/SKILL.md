@@ -8,7 +8,7 @@ description: Find a classic car, a part or a 3D print plan for one on the Rustin
 1. For something on the wishlist, `list_parts` with the status Wanted gives the parts, and `find_listings_for_part` finds listings that look like each.
 2. For anything else, use `search_listings` with the make, model and year. Try fewer filters when little comes back.
 3. Open the likely ones with `get_listing`. Compare the part numbers and the cars it is said to fit with the person's own car from `get_car`. Say plainly when the fit is a guess, and what to ask the seller.
-4. For trim, clips, knobs and brackets that nobody sells, look at `search_print_plans`.
+4. For trim, clips, knobs and brackets that nobody sells, look at `search_print_plans`, and `get_print_plan` for what people who printed it say about the fit. If no plan exists, look for the part with `search_print_requests` and offer to vote for it, or to ask for it with `add_print_request`. Everyone signed in sees a request, and nobody is bound to make the part.
 5. Show a short list with the price in its own currency, condition, distance and a link. Say what is missing, such as no photo of the part number.
 6. If nothing fits, offer to add the part as Wanted with `add_part` and to keep the search with `save_search`, with alerts if they want them.
 

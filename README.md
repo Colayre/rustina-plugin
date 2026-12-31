@@ -57,7 +57,8 @@ that runs the assistant, under that company's terms. VINs and policy numbers
 are left out unless you ask for them.
 
 The skills tell the assistant to ask you before it posts a listing or writes to
-another member. It cannot pay a listing fee, export your garage or delete it.
+another member. A Free garage's assistants may take 100 actions a day, and a
+Pro one's 2,000. They cannot export your garage or delete it.
 
 [Privacy](https://rustina.app/privacy) · [Terms](https://rustina.app/terms) ·
 support@colayre.com
