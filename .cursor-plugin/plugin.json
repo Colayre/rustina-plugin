@@ -1,7 +1,7 @@
 {
   "name": "rustina",
   "displayName": "Rustina",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "description": "Keep your classic cars' records in Rustina: maintenance, parts, projects, reminders and photos, and buy and sell on its marketplace.",
   "author": { "name": "Rustina", "email": "support@colayre.com" },
   "homepage": "https://rustina.app/features/ai-assistants",

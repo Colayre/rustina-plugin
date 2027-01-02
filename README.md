@@ -49,6 +49,10 @@ change, let it only look, or disconnect it.
 It runs no program on your computer, installs nothing else and collects
 nothing itself.
 
+In Claude, ChatGPT and other assistants that can draw, "show me my cars" puts
+them in the conversation as cards, with charts, listings and a button to mark a
+reminder done.
+
 ## What it sends, and where
 
 Your assistant sends Rustina what it looks up or saves, and any receipt, photo

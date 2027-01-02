@@ -14,7 +14,7 @@ description: Turn a receipt, invoice, logbook page, spreadsheet or spoken note i
    - Work that a reminder was for: `complete_reminder` with `logMaintenance`, which files the work and moves a repeating reminder on. Do not also use `add_maintenance`.
    - Other work: `add_maintenance`. Fuel: `add_fill_up`. A show, damage, storage or a registration: `add_history_entry`. Paint: `add_color`.
    - A part that was bought: `add_part`, then `install_part` if it went on the car.
-5. Offer to keep the paper itself with `add_document`, on the maintenance record when there is one.
+5. For a maintenance import, offer to file the work against a project on that car and to set the next service date. On Pro, offer to keep the paper itself with `add_document` on the returned maintenance record. If that fails, retry only the attachment.
 6. Say what was saved, with its date and cost, and link the car's page.
 
 Count each cost once. If a receipt covers a part and the labor to fit it, put the part's price on the part and the labor on the maintenance record, not the total on both.

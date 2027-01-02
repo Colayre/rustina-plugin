@@ -5,7 +5,7 @@ description: Say what classic cars in Rustina need next and turn it into a plan,
 
 # Plan car work
 
-1. Start with `get_garage_overview` for everything overdue or due soon. For one car, use `get_car`, `list_reminders` with its id, and `list_car_records` for maintenance.
+1. Start with `get_garage_overview` for everything overdue or due soon. When the person only asks what is due, `show_reminders` draws the list with a button to mark each one done. For one car, use `get_car`, `list_reminders` with its id, and `list_car_records` for maintenance.
 2. Answer first with what is overdue, then what is due soon, with dates and readings. Say what each rests on: a reminder, a record, or general advice about cars of that age.
 3. For a season, a show or a trip, compare the records with what such a car usually needs, and name the gaps, such as no brake fluid change on record. A gap in the records is not proof that the work was not done, so say "not on record".
 4. Offer to save the plan, and save only what the person agrees to:

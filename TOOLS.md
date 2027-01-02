@@ -8,6 +8,9 @@ What each tool on `https://rustina.app/mcp` can do:
   an offer or a listing, or deletes something for good. Your assistant should
   ask you each time.
 
+The `show_` tools draw their answer in the conversation, in an assistant that can
+do that. `load_pictures` is used by what they draw, not by the assistant.
+
 | Tool | What it does | Kind |
 | --- | --- | --- |
 | `get_garage_overview` | Garage overview | Read |
@@ -21,11 +24,17 @@ What each tool on `https://rustina.app/mcp` can do:
 | `ask_for_another_look` | Ask for another look at a notice | Sensitive write |
 | `list_cars` | List cars | Read |
 | `get_car` | A car's details | Read |
+| `get_handoff` | Choose history for a buyer | Read |
+| `create_handoff` | Make a one-use handoff code | Sensitive write |
+| `revoke_handoff` | Cancel a handoff code | Sensitive write |
+| `preview_handoff` | Preview a seller's history | Read |
+| `accept_handoff` | Add the seller's car and history | Sensitive write |
 | `get_car_timeline` | A car's timeline | Read |
 | `list_car_parts` | A car's parts | Read |
 | `get_car_spending` | A car's spending by year | Read |
 | `add_car` | Add a car | Write |
 | `update_car` | Change a car | Write |
+| `update_car_sale` | Correct a car's sale | Write |
 | `set_car_archived` | Archive a car or bring it back | Sensitive write |
 | `set_car_sharing` | Share a car's page | Sensitive write |
 | `list_collections` | List collections | Read |
@@ -113,4 +122,13 @@ What each tool on `https://rustina.app/mcp` can do:
 | `mark_conversation_read` | Mark a conversation read | Write |
 | `set_conversation_block` | Block or unblock someone | Sensitive write |
 | `report` | Report content or a person | Sensitive write |
+| `show_garage` | Show the garage | Read |
+| `show_cars` | Show the cars | Read |
+| `show_car` | Show a car | Read |
+| `show_car_timeline` | Show a car's history | Read |
+| `show_car_spending` | Show a car's spending | Read |
+| `show_reminders` | Show what is coming due | Read |
+| `show_listings` | Show marketplace listings | Read |
+| `show_listing` | Show a marketplace listing | Read |
+| `load_pictures` | Load pictures for a drawn answer | Read |
 | `delete_item` | Delete something for good | Sensitive write |
